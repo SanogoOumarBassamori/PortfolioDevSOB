@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio professionnel de SANOGO - Développeur Full Stack passionné, aspirant ingénieur en génie logiciel spécialisé en développement web et mobile.">
+    <meta name="keywords" content="développeur, full stack, portfolio, génie logiciel, web, mobile, Python, Java, Flutter">
+    <meta name="author" content="SANOGO">
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="SANOGO - Portfolio Développeur">
+    <meta property="og:description" content="Développeur Full Stack passionné, aspirant ingénieur en génie logiciel">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="assets/images/profile.jpg">
+
+    <title>SANOGO - Portfolio Développeur</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+</head>
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">
+                <span class="nav__logo-text">SANOGO</span>
+            </a>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#home" class="nav__link active-link">Accueil</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#about" class="nav__link">À propos</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">Compétences</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#projects" class="nav__link">Projets</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#education" class="nav__link">Formation</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#activities" class="nav__link">Activités</a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">Contact</a>
+                    </li>
+                </ul>
+                <div class="nav__close" id="nav-close">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="nav__actions">
+                <!-- Theme Toggle -->
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+
+                <!-- Mobile Toggle -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"></line>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <line x1="3" y1="18" x2="21" y2="18"></line>
+                    </svg>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main">
+        <!-- ========== HERO SECTION ========== -->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__content">
+                    <div class="home__data">
+                        <span class="home__greeting">Bonjour, je suis</span>
+                        <h1 class="home__name">SANOGO</h1>
+                        <h2 class="home__title">Développeur Full Stack</h2>
+                        <p class="home__description">
+                            Passionné par le développement logiciel et les technologies innovantes,
+                            j'aspire à devenir un excellent ingénieur en génie logiciel, créant des
+                            solutions robustes et élégantes qui font la différence.
+                        </p>
+                        <div class="home__buttons">
+                            <a href="#contact" class="button button--primary">
+                                Me contacter
+                            </a>
+                            <a href="assets/cv/SANOGO_CV.pdf" download class="button button--ghost">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" y1="15" x2="12" y2="3"></line>
+                                </svg>
+                                Télécharger CV
+                            </a>
+                        </div>
+                        <div class="home__social">
+                            <a href="#" class="home__social-link" aria-label="LinkedIn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="home__social-link" aria-label="GitHub">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                                </svg>
+                            </a>
+                            <a href="#" class="home__social-link" aria-label="Twitter">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="home__img">
+                    <div class="home__blob">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <mask id="mask0" mask-type="alpha">
+                                <path fill="#D9D9D9" d="M46.8,-60.3C58.9,-52.1,65.9,-35.6,69.3,-18.5C72.7,-1.4,72.6,16.4,66.1,31.8C59.6,47.2,46.8,60.2,31.6,66.8C16.4,73.4,-1.2,73.6,-18.1,68.7C-35,63.8,-51.2,53.8,-61.3,39.4C-71.4,25,-75.4,6.2,-72.8,-11.4C-70.2,-29,-61,-45.4,-47.8,-53.3C-34.6,-61.2,-17.3,-60.6,0.5,-61.2C18.3,-61.8,36.7,-68.5,46.8,-60.3Z" transform="translate(100 100)" />
+                            </mask>
+                            <g mask="url(#mask0)">
+                                <path fill="var(--primary-color)" d="M46.8,-60.3C58.9,-52.1,65.9,-35.6,69.3,-18.5C72.7,-1.4,72.6,16.4,66.1,31.8C59.6,47.2,46.8,60.2,31.6,66.8C16.4,73.4,-1.2,73.6,-18.1,68.7C-35,63.8,-51.2,53.8,-61.3,39.4C-71.4,25,-75.4,6.2,-72.8,-11.4C-70.2,-29,-61,-45.4,-47.8,-53.3C-34.6,-61.2,-17.3,-60.6,0.5,-61.2C18.3,-61.8,36.7,-68.5,46.8,-60.3Z" transform="translate(100 100)" />
+                                <image class="home__blob-img" x="12" y="18" href="assets/images/profile.jpg"/>
+                            </g>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Down Indicator -->
+            <div class="home__scroll">
+                <a href="#about" class="home__scroll-button">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" y1="5" x2="12" y2="19"></line>
+                        <polyline points="19 12 12 19 5 12"></polyline>
+                    </svg>
+                    <span class="home__scroll-name">Défiler</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- ========== ABOUT SECTION ========== -->
+        <section class="about section" id="about">
+            <div class="section__header">
+                <span class="section__subtitle">Découvrez mon parcours</span>
+                <h2 class="section__title">À propos de moi</h2>
+            </div>
+
+            <div class="about__container container grid">
+                <div class="about__content">
+                    <div class="about__info">
+                        <p class="about__description">
+                            Développeur passionné par l'innovation technologique et l'excellence du code,
+                            j'ai développé une solide expertise en développement web et mobile à travers mes
+                            études et mes projets personnels. Mon objectif est de devenir un ingénieur en
+                            génie logiciel reconnu pour sa capacité à créer des solutions élégantes,
+                            performantes et centrées sur l'utilisateur.
+                        </p>
+                        <p class="about__description">
+                            Ma polyvalence me permet d'intervenir sur toute la chaîne de développement,
+                            du backend au frontend, en passant par le développement mobile. J'accorde une
+                            importance particulière à la qualité du code, aux bonnes pratiques de
+                            développement et à l'apprentissage continu des nouvelles technologies.
+                        </p>
+                    </div>
+
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <h3 class="about__stat-number">5+</h3>
+                            <span class="about__stat-name">Langages maîtrisés</span>
+                        </div>
+                        <div class="about__stat">
+                            <h3 class="about__stat-number">10+</h3>
+                            <span class="about__stat-name">Outils & Technologies</span>
+                        </div>
+                        <div class="about__stat">
+                            <h3 class="about__stat-number">3+</h3>
+                            <span class="about__stat-name">Années d'études</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about__img">
+                    <img src="assets/images/about.jpg" alt="À propos" class="about__img-photo">
+                    <div class="about__img-overlay">
+                        <div class="about__box">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                                <line x1="8" y1="21" x2="16" y2="21"></line>
+                                <line x1="12" y1="17" x2="12" y2="21"></line>
+                            </svg>
+                            <h3>Code propre</h3>
+                            <p>Respect des standards et bonnes pratiques</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS SECTION ========== -->
+        <section class="skills section" id="skills">
+            <div class="section__header">
+                <span class="section__subtitle">Mes expertises techniques</span>
+                <h2 class="section__title">Compétences</h2>
+            </div>
+
+            <div class="skills__container container">
+                <!-- Programming Languages -->
+                <div class="skills__group">
+                    <h3 class="skills__group-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="16 18 22 12 16 6"></polyline>
+                            <polyline points="8 6 2 12 8 18"></polyline>
+                        </svg>
+                        Langages de programmation
+                    </h3>
+                    <div class="skills__items">
+                        <div class="skill__item">
+                            <div class="skill__header">
+                                <span class="skill__name">C</span>
+                                <span class="skill__level">Bon</span>
+                            </div>
+                            <div class="skill__bar">
+                                <span class="skill__percentage skill__percentage--75"></span>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <div class="skill__header">
+                                <span class="skill__name">Python</span>
+                                <span class="skill__level">Bon</span>
+                            </div>
+                            <div class="skill__bar">
+                                <span class="skill__percentage skill__percentage--80"></span>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <div class="skill__header">
+                                <span class="skill__name">Java SE</span>
+                                <span class="skill__level">Intermédiaire</span>
+                            </div>
+                            <div class="skill__bar">
+                                <span class="skill__percentage skill__percentage--70"></span>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <div class="skill__header">
+                                <span class="skill__name">HTML & CSS</span>
+                                <span class="skill__level">Bon</span>
+                            </div>
+                            <div class="skill__bar">
+                                <span class="skill__percentage skill__percentage--85"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Frameworks & Technologies -->
+                <div class="skills__group">
+                    <h3 class="skills__group-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                            <polyline points="2 17 12 22 22 17"></polyline>
+                            <polyline points="2 12 12 17 22 12"></polyline>
+                        </svg>
+                        Frameworks & Technologies
+                    </h3>
+                    <div class="skills__items">
+                        <div class="skill__item">
+                            <div class="skill__header">
+                                <span class="skill__name">Django</span>
+                                <span class="skill__level">Intermédiaire</span>
+                            </div>
+                            <div class="skill__bar">
+                                <span class="skill__percentage skill__percentage--70"></span>
+                            </div>
+                        </div>
+                        <div class="skill__item">
+                            <div class="skill__header">
+                                <span class="skill__name">Flutter</span>
+                                <span class="skill__level">Intermédiaire</span>
+                            </div>
+                            <div class="skill__bar">
+                                <span class="skill__percentage skill__percentage--65"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Software -->
+                <div class="skills__group">
+                    <h3 class="skills__group-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                        </svg>
+                        Outils & Logiciels
+                    </h3>
+                    <div class="skills__tools">
+                        <span class="skill__tool">Visual Studio Code</span>
+                        <span class="skill__tool">GNS3</span>
+                        <span class="skill__tool">Microsoft SQL Server</span>
+                        <span class="skill__tool">Photoshop</span>
+                        <span class="skill__tool">Pack Office</span>
+                        <span class="skill__tool">Git</span>
+                    </div>
+                </div>
+
+                <!-- Languages -->
+                <div class="skills__group">
+                    <h3 class="skills__group-title">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="2" y1="12" x2="22" y2="12"></line>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                        </svg>
+                        Langues
+                    </h3>
+                    <div class="skills__languages">
+                        <div class="language__item">
+                            <span class="language__name">Français</span>
+                            <span class="language__level">Langue maternelle</span>
+                        </div>
+                        <div class="language__item">
+                            <span class="language__name">Anglais</span>
+                            <span class="language__level">Intermédiaire</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== PROJECTS SECTION ========== -->
+        <section class="projects section" id="projects">
+            <div class="section__header">
+                <span class="section__subtitle">Mes réalisations</span>
+                <h2 class="section__title">Projets</h2>
+            </div>
+
+            <div class="projects__filters">
+                <button class="projects__filter-btn active" data-filter="all">Tous</button>
+                <button class="projects__filter-btn" data-filter="web">Web</button>
+                <button class="projects__filter-btn" data-filter="mobile">Mobile</button>
+                <button class="projects__filter-btn" data-filter="backend">Backend</button>
+            </div>
+
+            <div class="projects__container container grid">
+                <!-- Project 1 - Placeholder -->
+                <article class="project__card" data-category="web">
+                    <div class="project__img">
+                        <img src="assets/images/project-1.jpg" alt="Projet Web" loading="lazy">
+                        <div class="project__overlay">
+                            <a href="#" class="project__button" aria-label="Voir le projet">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">Application Web Django</h3>
+                        <p class="project__description">
+                            Application web complète développée avec Django, démontrant la maîtrise du
+                            framework et des bonnes pratiques de développement backend.
+                        </p>
+                        <div class="project__technologies">
+                            <span class="project__tech">Python</span>
+                            <span class="project__tech">Django</span>
+                            <span class="project__tech">HTML/CSS</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 - Placeholder -->
+                <article class="project__card" data-category="mobile">
+                    <div class="project__img">
+                        <img src="assets/images/project-2.jpg" alt="Projet Mobile" loading="lazy">
+                        <div class="project__overlay">
+                            <a href="#" class="project__button" aria-label="Voir le projet">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">Application Mobile Flutter</h3>
+                        <p class="project__description">
+                            Application mobile multiplateforme développée avec Flutter, offrant une
+                            expérience utilisateur fluide et intuitive.
+                        </p>
+                        <div class="project__technologies">
+                            <span class="project__tech">Flutter</span>
+                            <span class="project__tech">Dart</span>
+                            <span class="project__tech">Firebase</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 - Placeholder -->
+                <article class="project__card" data-category="backend">
+                    <div class="project__img">
+                        <img src="assets/images/project-3.jpg" alt="Projet Backend" loading="lazy">
+                        <div class="project__overlay">
+                            <a href="#" class="project__button" aria-label="Voir le projet">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                    <polyline points="15 3 21 3 21 9"></polyline>
+                                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="project__content">
+                        <h3 class="project__title">API RESTful Python</h3>
+                        <p class="project__description">
+                            Développement d'une API RESTful robuste avec documentation complète,
+                            authentification et gestion des erreurs.
+                        </p>
+                        <div class="project__technologies">
+                            <span class="project__tech">Python</span>
+                            <span class="project__tech">API REST</span>
+                            <span class="project__tech">SQL</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ========== EDUCATION SECTION ========== -->
+        <section class="education section" id="education">
+            <div class="section__header">
+                <span class="section__subtitle">Mon parcours académique</span>
+                <h2 class="section__title">Formation</h2>
+            </div>
+
+            <div class="education__container container">
+                <div class="timeline">
+                    <!-- Education Item 1 -->
+                    <div class="timeline__item">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2023 - 2024</span>
+                            <h3 class="timeline__title">Licence 2 - Informatique</h3>
+                            <p class="timeline__institution">Université / École Supérieure</p>
+                            <p class="timeline__description">
+                                Approfondissement des concepts de programmation orientée objet,
+                                structures de données, algorithmique avancée et développement web.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 2 -->
+                    <div class="timeline__item">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">2022 - 2023</span>
+                            <h3 class="timeline__title">Licence 1 - Informatique</h3>
+                            <p class="timeline__institution">Université / École Supérieure</p>
+                            <p class="timeline__description">
+                                Fondamentaux de l'informatique : programmation, bases de données,
+                                systèmes d'exploitation et réseaux.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Education Item 3 -->
+                    <div class="timeline__item">
+                        <div class="timeline__marker"></div>
+                        <div class="timeline__content">
+                            <span class="timeline__date">Avant 2022</span>
+                            <h3 class="timeline__title">Baccalauréat</h3>
+                            <p class="timeline__institution">Lycée</p>
+                            <p class="timeline__description">
+                                Obtention du baccalauréat avec mention, développant un intérêt
+                                marqué pour les sciences et les technologies.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== ACTIVITIES SECTION ========== -->
+        <section class="activities section" id="activities">
+            <div class="section__header">
+                <span class="section__subtitle">Engagement & Leadership</span>
+                <h2 class="section__title">Activités & Responsabilités</h2>
+            </div>
+
+            <div class="activities__container container grid">
+                <div class="activity__card">
+                    <div class="activity__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                            <circle cx="9" cy="7" r="4"></circle>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                        </svg>
+                    </div>
+                    <h3 class="activity__title">Chef de Projet</h3>
+                    <p class="activity__description">
+                        Direction et coordination d'équipes dans le cadre de projets académiques,
+                        développant des compétences en gestion de projet, communication et leadership.
+                    </p>
+                </div>
+
+                <div class="activity__card">
+                    <div class="activity__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="activity__title">Délégué de Classe</h3>
+                    <p class="activity__description">
+                        Représentation des étudiants auprès de l'administration, médiation et
+                        organisation d'événements, renforçant mes capacités de communication et de négociation.
+                    </p>
+                </div>
+
+                <div class="activity__card">
+                    <div class="activity__icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <line x1="12" y1="8" x2="12" y2="12"></line>
+                            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                        </svg>
+                    </div>
+                    <h3 class="activity__title">Membre d'Associations</h3>
+                    <p class="activity__description">
+                        Participation active dans différents clubs et associations étudiantes,
+                        contribuant à l'organisation d'événements et au développement de la vie associative.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== CONTACT SECTION ========== -->
+        <section class="contact section" id="contact">
+            <div class="section__header">
+                <span class="section__subtitle">Restons en contact</span>
+                <h2 class="section__title">Contactez-moi</h2>
+            </div>
+
+            <div class="contact__container container grid">
+                <div class="contact__info">
+                    <h3 class="contact__info-title">Discutons de votre projet</h3>
+                    <p class="contact__info-description">
+                        Vous avez un projet en tête ou souhaitez simplement échanger ?
+                        N'hésitez pas à me contacter via le formulaire ou directement par mes
+                        coordonnées ci-dessous.
+                    </p>
+
+                    <div class="contact__details">
+                        <div class="contact__detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:votre.email@example.com">votre.email@example.com</a>
+                            </div>
+                        </div>
+
+                        <div class="contact__detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <div>
+                                <h4>Téléphone</h4>
+                                <a href="tel:+33XXXXXXXXX">+33 X XX XX XX XX</a>
+                            </div>
+                        </div>
+
+                        <div class="contact__detail">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <h4>Localisation</h4>
+                                <span>Ville, Pays</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact__form" id="contact-form">
+                    <div class="contact__form-div">
+                        <label for="contact-name" class="contact__form-tag">Nom complet</label>
+                        <input
+                            type="text"
+                            id="contact-name"
+                            name="name"
+                            placeholder="Entrez votre nom"
+                            class="contact__form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact__form-div">
+                        <label for="contact-email" class="contact__form-tag">Email</label>
+                        <input
+                            type="email"
+                            id="contact-email"
+                            name="email"
+                            placeholder="Entrez votre email"
+                            class="contact__form-input"
+                            required
+                        >
+                    </div>
+
+                    <div class="contact__form-div contact__form-area">
+                        <label for="contact-message" class="contact__form-tag">Message</label>
+                        <textarea
+                            id="contact-message"
+                            name="message"
+                            cols="30"
+                            rows="10"
+                            placeholder="Écrivez votre message"
+                            class="contact__form-input"
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="button button--primary contact__button">
+                        Envoyer le message
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="22" y1="2" x2="11" y2="13"></line>
+                            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                        </svg>
+                    </button>
+
+                    <p class="contact__message" id="contact-message-status"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer__container container">
+            <div class="footer__content grid">
+                <div class="footer__info">
+                    <h2 class="footer__title">SANOGO</h2>
+                    <p class="footer__description">
+                        Développeur Full Stack passionné par la création de solutions
+                        innovantes et performantes.
+                    </p>
+                </div>
+
+                <div class="footer__links">
+                    <h3 class="footer__subtitle">Navigation</h3>
+                    <ul class="footer__list">
+                        <li><a href="#about" class="footer__link">À propos</a></li>
+                        <li><a href="#skills" class="footer__link">Compétences</a></li>
+                        <li><a href="#projects" class="footer__link">Projets</a></li>
+                        <li><a href="#contact" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__social">
+                    <h3 class="footer__subtitle">Réseaux sociaux</h3>
+                    <div class="footer__social-links">
+                        <a href="#" class="footer__social-link" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="GitHub">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="footer__social-link" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p class="footer__copy">
+                    &copy; 2024 SANOGO. Tous droits réservés.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== SCROLL UP ========== -->
+    <a href="#" class="scrollup" id="scroll-up">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+        </svg>
+    </a>
+
+    <!-- ========== MAIN JS ========== -->
+    <script src="js/main.js"></script>
+</body>
+</html>
